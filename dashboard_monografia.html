@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Familiarización en Primera Infancia - Ema López Silva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ========== PORTADA CON VIDEO DE FONDO ========== -->
+    <section class="hero" id="inicio">
+        <video class="hero-video-bg" autoplay muted loop playsinline>
+            <source src="img/videoPies.mp4" type="video/mp4">
+        </video> 
+        <div class="hero-content">
+            <div class="hero-badge">Monografía</div>
+            <h1>Perido de familiarización en la educacion en primera: <span>un compromiso compartido</span></h1>
+            <p class="hero-subtitle">Tecnicatura de Educador en Primera Infancia</p>
+            <p class="hero-author">Ema López Silva · CENFORES · INAU · Uruguay</p>
+            <a href="#menu" class="scroll-hint">
+                <span> Explorá los capítulos </span>
+                <i class="fas fa-chevron-down"></i>
+            </a>
+        </div>
+    </section>
+
+    <!-- ========== MENU DE CIRCULOS ========== -->
+    <section class="menu-section" id="menu">
+        <h2 class="menu-title">
+            Estructura de la investigación
+            <span>Hacé clic en cada círculo para explorar el capítulo</span>
+        </h2>
+        <div class="circles-container">
+            <button class="circle-card c1" onclick="showChapter('cap1')">
+                <span class="circle-number">1</span>
+                <span class="circle-label">Primera Infancia y Educación</span>
+                <span class="circle-hint"><i class="fas fa-hand-pointer"></i> Ver capítulo</span>
+            </button>
+            <button class="circle-card c2" onclick="showChapter('cap2')">
+                <span class="circle-number">2</span>
+                <span class="circle-label">Del "Adaptación" a la "Familiarización"</span>
+                <span class="circle-hint"><i class="fas fa-hand-pointer"></i> Ver capítulo</span>
+            </button>
+            <button class="circle-card c3" onclick="showChapter('cap3')">
+                <span class="circle-number">3</span>
+                <span class="circle-label">La Educadora como Figura de Referencia</span>
+                <span class="circle-hint"><i class="fas fa-hand-pointer"></i> Ver capítulo</span>
+            </button>
+        </div>
+    </section>
+
+    <!-- ========== CAPITULO 1 (4 imagenes de fondo) ========== -->
+    <section class="chapter-section" id="cap1">
+        <div class="bg-slideshow" id="slideshow-cap1">
+            <div class="bg-slide active" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/7d7560ad5f3a969765b40624619aec96.png')"></div>
+            <div class="bg-slide" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/ceef70f6ebf35f5e789e9867015f510b.png')"></div>
+            <div class="bg-slide" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/694d803ce2c36c0bfcc40988b9f15b2d.png')"></div>
+            <div class="bg-slide" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/75cc2634f038f972b2822da806974ee2.png')"></div>
+            <div class="bg-overlay"></div>
+        </div>
+        <div class="chapter-header c1-bg">
+            <span class="chapter-num">Capítulo 1</span>
+            <h2>¿Qué entendemos por primera infancia y qué es educación en primera infancia?</h2>
+        </div>
+        <div class="chapter-content">
+            <p>La Educación en Primera Infancia exige una comprensión rigurosa de aquello que se pone en juego en los primeros años de vida. Entre el nacimiento y los tres años, cada experiencia cotidiana adquiere un valor particular, ya que las formas de cuidado, la estabilidad de las presencias adultas, la calidad de las interacciones y la organización del ambiente inciden de manera directa en la construcción de seguridad, en la apertura al entorno y en las primeras formas de autonomía.</p>
+
+            <p>El <strong>Marco Curricular</strong> define a la Primera Infancia como <em>"una etapa crucial en la vida de las personas, en la que se producen hitos y procesos relevantes del desarrollo que requieren de ambientes enriquecidos afectiva y culturalmente"</em> (CCEPI, 2014). Se trata de un período que abarca desde el nacimiento hasta los seis años, donde los primeros treinta y seis meses ocupan un lugar de particular sensibilidad por la plasticidad cerebral y por las experiencias tempranas.</p>
+
+            <h3>Características del desarrollo (0 a 3 años)</h3>
+            <p>Durante los tres primeros años de vida, los cambios que se producen en el ser humano son tantos y tan rápidos como no lo volverán a ser en ninguna otra etapa. El niño transita desde la dependencia y el apego hacia las primeras formas de autonomía, desde la indiferenciación hacia la noción de sí mismo y la relación con los otros.</p>
+
+            <blockquote>"La seguridad básica se construye a partir de experiencias reiteradas de sostén, disponibilidad, reconocimiento y respuesta oportuna por parte de los adultos de referencia."</blockquote>
+
+            <p>La teoría del apego de Bowlby resulta central: la figura de apego funciona como <strong>base segura</strong> desde la cual el niño puede explorar el entorno. En este marco, la educación en primera infancia no puede reducirse a un enfoque asistencial, sino que requiere una propuesta pedagógica intencionada, integral y respetuosa de las singularidades infantiles.</p>
+        </div>
+        <div class="btn-wrap">
+            <button class="back-btn" onclick="goBack()"><i class="fas fa-arrow-left"></i> Volver al menú</button>
+        </div>
+    </section>
+
+    <!-- ========== CAPITULO 2 (2 imagenes de fondo) ========== -->
+    <section class="chapter-section" id="cap2">
+        <div class="bg-slideshow" id="slideshow-cap2">
+            <div class="bg-slide active" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/52665fb7cbeffe1c40129a119b5e8737.png')"></div>
+            <div class="bg-slide" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/9d93f31ac2f955de4495f28943d459ca.png')"></div>
+            <div class="bg-overlay"></div>
+        </div>
+        <div class="chapter-header c2-bg">
+            <span class="chapter-num">Capítulo 2</span>
+            <h2>Del período de "adaptación" al proceso de "familiarización"</h2>
+        </div>
+        <div class="chapter-content">
+            <p>El presente trabajo propone reflexionar sobre el proceso de familiarización, superando lecturas centradas en la "adaptación" para abordarlo como una <strong>construcción compartida de confianza, acuerdos y pertenencia</strong>. El centro educativo asume un rol activo en la creación de condiciones de previsibilidad, estabilidad y disponibilidad afectiva.</p>
+
+            <h3>Organización institucional y trabajo en equipo</h3>
+            <p>La familiarización precisa una organización pensada con antelación pero al mismo tiempo flexible, donde los tiempos, las propuestas, la permanencia de las familias, la distribución de los grupos y la disponibilidad adulta respondan a criterios pedagógicos y a condiciones institucionales definidas.</p>
+
+            <h3>Corresponsabilidad entre institución y familia</h3>
+            <p>La familia ocupa un lugar de primera relevancia como primer entorno educador. El cuidado y la educación de los niños pequeños se sostienen en una <strong>responsabilidad compartida</strong> entre familias, educadores e instituciones. Esto implica asumir que cada intervención debe considerar historias familiares, modalidades de crianza, contextos de vida y necesidades singulares.</p>
+
+            <blockquote class="c2-b">"Familiarizar es establecer vínculos entre todas las personas implicadas en la educación de un niño" (Febrer & Jansà, 2011).</blockquote>
+
+            <h3>Estrategias de acompañamiento</h3>
+            <p>Se analizan prácticas y decisiones de organización vinculadas a tiempos, espacios y comunicación con las familias, con el propósito de sostener acompañamientos progresivos que contemplen ritmos singulares. El ingreso al centro educativo exige generar ambientes humanos acogedores donde sea posible desenvolver vínculos significativos.</p>
+        </div>
+        <div class="btn-wrap">
+            <button class="back-btn" onclick="goBack()"><i class="fas fa-arrow-left"></i> Volver al menú</button>
+        </div>
+    </section>
+
+    <!-- ========== CAPITULO 3 (2 imagenes de fondo) ========== -->
+    <section class="chapter-section" id="cap3">
+        <div class="bg-slideshow" id="slideshow-cap3">
+            <div class="bg-slide active" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/c6447dbbc5669ddf9874f67108b1d275.png')"></div>
+            <div class="bg-slide" style="background-image: url('https://cdn.oreateai.com/aiimage/upload/fde07633eb284e0bbc1a31f0/e32d0f3a09cd1cd914e44344a204345e.png')"></div>
+            <div class="bg-overlay"></div>
+        </div>
+        <div class="chapter-header c3-bg">
+            <span class="chapter-num">Capítulo 3</span>
+            <h2>La educadora como figura de referencia y profesional</h2>
+        </div>
+        <div class="chapter-content">
+            <p>La educadora asume un papel clave en la construcción de vínculos durante el proceso de familiarización. Es la <strong>figura de referencia y acompañamiento afectivo</strong> para las niñas, los niños y sus familias, brindando un vínculo de seguridad y confianza a partir de la presencia y la disponibilidad corporal y emocional.</p>
+
+            <h3>¿Cuál es el rol de la educadora?</h3>
+            <p>La educadora ofrece un sostén emocional que permite a los niños habitar el espacio con confianza. Su presencia estable, sensible y disponible física y emocionalmente interpreta las señales que expresan los niños y responde de forma apropiada. La observación y la planificación situada se asumen como herramientas principales para orientar la intervención.</p>
+
+            <h3>Implicancias y desafíos</h3>
+            <p>La práctica profesional en este tramo requiere jerarquizar intervenciones, distribuir la atención, pedir apoyo cuando la situación lo demanda y trabajar en articulación con otras integrantes del equipo. Resulta imprescindible <strong>evitar comparaciones entre los niños o entre familias</strong>, ya que cada proceso se desenvuelve de manera singular.</p>
+
+            <blockquote class="c3-b">"La observación es el instrumento básico que permite al educador adaptarse al crecimiento de los niños, respetar sus ritmos individuales y aportar objetividad y rigor al trabajo educativo" (Lobo, 2024).</blockquote>
+
+            <p>El uso del lenguaje asume una función pedagógica de primer orden: organiza, anticipa, nombra y dota de sentido lo que sucede. Lejos de reducirse a un período transitorio, el ingreso al centro educativo pone en juego condiciones decisivas para la construcción del vínculo con la institución.</p>
+        </div>
+        <div class="btn-wrap">
+            <button class="back-btn" onclick="goBack()"><i class="fas fa-arrow-left"></i> Volver al menú</button>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>Ema López Silva</strong> · Tutora: Giovana Robaina · CENFORES · INAU · Uruguay · 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
